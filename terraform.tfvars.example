@@ -1,0 +1,6 @@
+do_token       = ""
+region         = "nyc1"
+project_name   = "ferreteria"
+allowed_cidrs  = ["45.181.206.118/32"]
+droplet_size   = "s-1vcpu-1gb"
+ssh_fingerprints = [ec:87:d7:de:60:d4:96:4d:1e:d8:35:be:66:c3:7f:a1]
